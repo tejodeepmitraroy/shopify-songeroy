@@ -2,15 +2,18 @@
   "name": "songeroy",
   "private": true,
   "type": "module",
+  "packageManager": "yarn@4.18.1",
   "scripts": {
     "build": "react-router build",
     "dev": "react-router dev",
+    "lint": "react-router typegen && tsc --noEmit",
     "start": "react-router-serve ./build/server/index.js",
-    "typecheck": "react-router typegen && tsc"
+    "typecheck": "react-router typegen && tsc && hydrogen gql check --fail-on-warn"
   },
   "dependencies": {
     "@react-router/node": "^8.5.3",
     "@react-router/serve": "^8.5.3",
+    "@shopify/hydrogen": "^2026.10.3",
     "isbot": "^5.1.36",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
