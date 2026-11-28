@@ -7,7 +7,8 @@
     "dev": "react-router dev",
     "lint": "react-router typegen && tsc --noEmit",
     "start": "react-router-serve ./build/server/index.js",
-    "typecheck": "react-router typegen && tsc && hydrogen gql check --fail-on-warn"
+    "typecheck": "react-router typegen && tsc && hydrogen gql check --fail-on-warn",
+    "deploy": "shopify hydrogen deploy --assets-dir build/client --worker-dir build/server"
   },
   "dependencies": {
     "@react-router/node": "^8.5.3",
@@ -20,6 +21,7 @@
   },
   "devDependencies": {
     "@react-router/dev": "^8.5.3",
+    "@shopify/cli": "^5.1.0",
     "@tailwindcss/vite": "^4.2.2",
     "@types/node": "^22",
     "@types/react": "^19.3.0",
