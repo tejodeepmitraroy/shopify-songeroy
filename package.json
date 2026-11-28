@@ -2,7 +2,6 @@
   "name": "songeroy",
   "private": true,
   "type": "module",
-  "packageManager": "yarn@4.18.1",
   "scripts": {
     "build": "react-router build",
     "dev": "react-router dev",
